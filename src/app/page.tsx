@@ -109,11 +109,11 @@ export default function LandingPage() {
       <TestimonialCardTwelve
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", name: "Sarah Miller", imageSrc: "https://pixabay.com/get/gd3f136d8964bed714325608812fdf9bc8628126818f6a68f084ab4475b2d3b71c0a410bb84fda6ec3b673ab1785803bb4825ec9cc9aeab3079443dfd1284e249_1280.jpg" },
+        { id: "1", name: "Sarah Miller", imageSrc: "https://pixabay.com/get/gd3f136d8964bed714325608812fdf9bc8628126818f6a68f084ab4475b2d3b71c0a410bb84fda6ec3b673ab1785803bb4825ec9cc9aeab3079443dfd1284e249_1280.jpg?_wi=1" },
         { id: "2", name: "James Chen", imageSrc: "https://pixabay.com/get/g11fec943084ebed327a08c1bddedaa722b755a1c6d9322deff13b09059b7f309343a86cd0aefb9b8491ea80f359f9a2853e5f357e1f7bfacacee53759821245d_1280.jpg" },
         { id: "3", name: "Elena Rodriguez", imageSrc: "https://pixabay.com/get/g1930e319a99c7bf39a47fceb98081c6b985c767924124d01193e5839ab4350222c8d5a266cc39658d0836f904384a426fede7759278a60dd81b87da7f3ac3f0f_1280.jpg" },
         { id: "4", name: "David Kim", imageSrc: "https://pixabay.com/get/g582867e34e6c5845a2b617e07047986ae44eb7e1d8be9ad2ce56801572a21e246e0d4b74589de47392a6b98966f0333bc5dee9c76bf84cedda8406ac777f2ed1_1280.jpg" },
-        { id: "5", name: "Alex Smith", imageSrc: "https://pixabay.com/get/gd3f136d8964bed714325608812fdf9bc8628126818f6a68f084ab4475b2d3b71c0a410bb84fda6ec3b673ab1785803bb4825ec9cc9aeab3079443dfd1284e249_1280.jpg" }
+        { id: "5", name: "Alex Smith", imageSrc: "https://pixabay.com/get/gd3f136d8964bed714325608812fdf9bc8628126818f6a68f084ab4475b2d3b71c0a410bb84fda6ec3b673ab1785803bb4825ec9cc9aeab3079443dfd1284e249_1280.jpg?_wi=2" }
       ]}
       cardTitle="Loved by Locals"
       cardTag="Reviews"
