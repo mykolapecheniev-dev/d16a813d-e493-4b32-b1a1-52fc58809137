@@ -189,7 +189,7 @@ export default function LandingPage() {
         {
           id: "1",
           name: "Sarah Miller",
-          imageSrc: "https://pixabay.com/get/gd3f136d8964bed714325608812fdf9bc8628126818f6a68f084ab4475b2d3b71c0a410bb84fda6ec3b673ab1785803bb4825ec9cc9aeab3079443dfd1284e249_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gd3f136d8964bed714325608812fdf9bc8628126818f6a68f084ab4475b2d3b71c0a410bb84fda6ec3b673ab1785803bb4825ec9cc9aeab3079443dfd1284e249_1280.jpg?_wi=1",
         },
         {
           id: "2",
@@ -209,7 +209,7 @@ export default function LandingPage() {
         {
           id: "5",
           name: "Alex Smith",
-          imageSrc: "https://pixabay.com/get/gd3f136d8964bed714325608812fdf9bc8628126818f6a68f084ab4475b2d3b71c0a410bb84fda6ec3b673ab1785803bb4825ec9cc9aeab3079443dfd1284e249_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gd3f136d8964bed714325608812fdf9bc8628126818f6a68f084ab4475b2d3b71c0a410bb84fda6ec3b673ab1785803bb4825ec9cc9aeab3079443dfd1284e249_1280.jpg?_wi=2",
         },
       ]}
       cardTitle="Loved by Locals"
